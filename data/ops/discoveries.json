@@ -22059,5 +22059,70 @@
     "universityId": "aiub",
     "shortName": "AIUB",
     "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/notice/2026/nov/ssc_circular_30_11_26.pdf",
+    "foundOn": "https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "foundAt": "2026-11-30T23:50:27.802Z",
+    "title": "Click Here To Download",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/notice/2026/nov/ssc_circular_30_11_26.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2026-11-30T23:50:27.803Z",
+    "title": "জানুয়ারি-জুন/২০২৭ সেমিস্টারে মৃত্তিকা বিজ্ঞান বিভাগে এমএস ছাত্র-ছাত্রী ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 17,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/re-admission-notice-of-b-sc-in-textile-engineering-l4-t2-session-2024-25-2",
+    "foundOn": "https://www.butex.edu.bd/homepage/",
+    "foundAt": "2026-11-30T23:54:44.009Z",
+    "title": "Re-Admission Notice of B.Sc. in Textile Engineering L4-T2 Session: 2024-25",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/re-admission-notice-of-b-sc-in-textile-engineering-l4-t2-session-2024-25-2",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%b8%e0%a6%bf-%e0%a6%87%e0%a6%a8-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%9f%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%87%e0%a6%9e%e0%a7%8d%e0%a6%9c-3",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-11-30T23:54:49.173Z",
+    "title": "বিএসসি ইন টেক্সটাইল ইঞ্জিনিয়ারিং প্রোগ্রামের ২০২৬- ২৭ সেশনে লেভেল-১ টার্ম-১ এ ভর্তির আবেদন অনিবার্য কারণবশত ০১/১২/২০২৬ তারিখের পরিবর্তে আগামী ১০/১২/২০২৬ তারিখ থেকে শুরু হবে",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%b8%e0%a6%bf-%e0%a6%87%e0%a6%a8-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%9f%e0%a6%be%e0%a6%87%e0",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "foundOn": "https://www.aiub.edu/",
+    "foundAt": "2026-11-30T23:57:11.122Z",
+    "title": "30 Nov Admission Test Written Result and Viva Schedule of Spring 2026-27 (Except LL B &amp; B Pharm) of ...",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "aiub:https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "universityId": "aiub",
+    "shortName": "AIUB",
+    "downloaded": false
   }
 ]
