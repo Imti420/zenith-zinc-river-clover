@@ -22904,5 +22904,44 @@
     "universityId": "pust",
     "shortName": "PUST",
     "downloaded": false
+  },
+  {
+    "url": "https://pust.ac.bd/includes/images/notices/Notice%202025_226.pdf",
+    "foundOn": "https://pust.ac.bd/",
+    "foundAt": "2026-12-05T16:59:30.765Z",
+    "title": "Download",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "pust:https://pust.ac.bd/includes/images/notices/Notice%202025_226.pdf",
+    "universityId": "pust",
+    "shortName": "PUST",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2029?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-05T17:01:45.158Z",
+    "title": "05 Dec 2026 Admission Test Result of MD/MS Phase-A Residency Program March 2027 (Faculty of Basic Science &amp; Paraclinical Science) NEW",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2029?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.iu.ac.bd/public/images/notice/5a751facb399027f872e450b1adf7fd4.pdf",
+    "foundOn": "https://www.iu.ac.bd/",
+    "foundAt": "2026-12-05T17:09:40.486Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://www.iu.ac.bd/public/images/notice/5a751facb399027f872e450b1adf7fd4.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
+    "downloaded": false
   }
 ]
