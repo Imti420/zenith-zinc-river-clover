@@ -23164,5 +23164,57 @@
     "universityId": "bup",
     "shortName": "BUP",
     "downloaded": false
+  },
+  {
+    "url": "https://www.sau.edu.bd/uploads/pdf/notice/2026-12-06_6b158f3cc6da4.pdf",
+    "foundOn": "https://www.sau.edu.bd/",
+    "foundAt": "2026-12-06T21:28:26.391Z",
+    "title": "Download",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "agri:https://www.sau.edu.bd/uploads/pdf/notice/2026-12-06_6b158f3cc6da4.pdf",
+    "universityId": "agri",
+    "shortName": "AGRI",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.sau.edu.bd/home/notice-detail/1112",
+    "foundOn": "https://www.sau.edu.bd/",
+    "foundAt": "2026-12-06T21:28:28.368Z",
+    "title": "শেকৃবির এমএস ও পিএইচডি প্রোগ্রামের জুলাই--ডিসেম্বর/২৫ ও জুলাই-ডিসেম্বর/২৬ সেমিস্টারের আগামী ০৭.১২.২৬ ইং তারিখের মিড টার্ম পরীক্ষা অনিবার্য কারণ বশতঃ স্থগিতকরন সংক্রান্ত নোটিশ।",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "agri:https://www.sau.edu.bd/home/notice-detail/1112",
+    "universityId": "agri",
+    "shortName": "AGRI",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.sau.edu.bd/uploads/pdf/notice/2026-12-06_6b158f3cc6da4.pdf",
+    "foundOn": "https://www.sau.edu.bd/",
+    "foundAt": "2026-12-06T21:34:47.751Z",
+    "title": "Download",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "sau:https://www.sau.edu.bd/uploads/pdf/notice/2026-12-06_6b158f3cc6da4.pdf",
+    "universityId": "sau",
+    "shortName": "SAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.sau.edu.bd/home/notice-detail/1112",
+    "foundOn": "https://www.sau.edu.bd/",
+    "foundAt": "2026-12-06T21:34:47.756Z",
+    "title": "শেকৃবির এমএস ও পিএইচডি প্রোগ্রামের জুলাই--ডিসেম্বর/২৫ ও জুলাই-ডিসেম্বর/২৬ সেমিস্টারের আগামী ০৭.১২.২৬ ইং তারিখের মিড টার্ম পরীক্ষা অনিবার্য কারণ বশতঃ স্থগিতকরন সংক্রান্ত নোটিশ।",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "sau:https://www.sau.edu.bd/home/notice-detail/1112",
+    "universityId": "sau",
+    "shortName": "SAU",
+    "downloaded": false
   }
 ]
