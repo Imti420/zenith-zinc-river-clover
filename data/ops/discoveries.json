@@ -22943,5 +22943,44 @@
     "universityId": "iu",
     "shortName": "IU",
     "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/wp-content/uploads/2026/12/GST-Admission-circular.pdf",
+    "foundOn": "https://neu.ac.bd/gst-notice/",
+    "foundAt": "2026-12-06T04:00:23.261Z",
+    "title": "Click here to download the file.",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/wp-content/uploads/2026/12/GST-Admission-circular.pdf",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/gst-notice/feed",
+    "foundOn": "https://neu.ac.bd/gst-notice/",
+    "foundAt": "2026-12-06T04:00:23.261Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/gst-notice/feed",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/gst-notice",
+    "foundOn": "https://neu.ac.bd/",
+    "foundAt": "2026-12-06T04:00:23.262Z",
+    "title": "GST(General, Science &#038; Technology) গুচ্ছভুক্ত বিশ্ববিদ্যালয়সমূহের স্নাতক ১ম বর্ষ সমন্বিত ভর্তি পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 15,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/gst-notice",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
   }
 ]
