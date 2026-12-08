@@ -23476,5 +23476,44 @@
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.aiub.edu/admission-test-written-final-result-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "foundOn": "https://www.aiub.edu/",
+    "foundAt": "2026-12-08T02:58:08.975Z",
+    "title": "07 Dec Admission Test Final Result Spring 2026-27 (Except LL.B &amp; B. Pharm) of Spring...",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "aiub:https://www.aiub.edu/admission-test-written-final-result-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "universityId": "aiub",
+    "shortName": "AIUB",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.aiub.edu/admission-test-final-result---llb--b-pharm-of-spring-26-27-slot-2",
+    "foundOn": "https://www.aiub.edu/",
+    "foundAt": "2026-12-08T02:58:10.735Z",
+    "title": "07 Dec ADMISSION TEST FINAL RESULT - LL.B &amp; B. PHARM OF SPRING 26-27 (SLOT-2)",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "aiub:https://www.aiub.edu/admission-test-final-result---llb--b-pharm-of-spring-26-27-slot-2",
+    "universityId": "aiub",
+    "shortName": "AIUB",
+    "downloaded": false
+  },
+  {
+    "url": "https://pust.ac.bd/includes/images/notices/PUST%20GST%20Admission%20Eligibility%20Criteria%202026-2027.pdf",
+    "foundOn": "https://pust.ac.bd/admission",
+    "foundAt": "2026-12-08T03:05:08.047Z",
+    "title": "Download",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "pust:https://pust.ac.bd/includes/images/notices/PUST%20GST%20Admission%20Eligibility%20Criteria%202026-2027.pdf",
+    "universityId": "pust",
+    "shortName": "PUST",
+    "downloaded": false
   }
 ]
