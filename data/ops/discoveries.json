@@ -24022,5 +24022,18 @@
     "universityId": "pust",
     "shortName": "PUST",
     "downloaded": false
+  },
+  {
+    "url": "https://www.ub.ac.bd/admission.html",
+    "foundOn": "https://www.ub.ac.bd/",
+    "foundAt": "2026-12-10T03:56:16.517Z",
+    "title": "Apply Now",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "ub:https://www.ub.ac.bd/admission.html",
+    "universityId": "ub",
+    "shortName": "UB",
+    "downloaded": false
   }
 ]
