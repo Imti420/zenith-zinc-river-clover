@@ -24308,5 +24308,18 @@
     "universityId": "bu",
     "shortName": "BU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/administrative/1884268725731811.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-11T09:47:54.789Z",
+    "title": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের ৬ষ্ঠ সমাবর্তন উপলক্ষ্যে গ্রাজুয়েটদের সাথে যোগাযোগ প্রসঙ্গে",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/administrative/1884268725731811.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
   }
 ]
