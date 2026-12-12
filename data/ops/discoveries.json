@@ -24321,5 +24321,83 @@
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/examinaiton/1884273676746838.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-12T03:03:03.269Z",
+    "title": "Exam Schedule of MDM Program - 262 Term (2nd &amp; 4th Semester) 2026-12-11",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/examinaiton/1884273676746838.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/administrative/1884275184170668.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-12T03:03:03.269Z",
+    "title": "Study Center Change Notice of 02 Students, BEd Program",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/administrative/1884275184170668.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/officeorder/1884273180205106.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-12T03:03:03.269Z",
+    "title": "Office Order of Md. Abu Bakar, Regional Director, Rajshahi Regional Center, Rajshahi, BOU",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/officeorder/1884273180205106.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/officeorder/1884273430564963.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-12T03:03:03.269Z",
+    "title": "NOC of Saiduzzaman, Assistant Director , Mymensingh Regional Center, BOU",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/officeorder/1884273430564963.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/officeorder/1884272903933078.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-12T03:03:03.269Z",
+    "title": "Office Order of Sifat Shaharear, Programmer, ICT Unit, ICT &amp; E-Learning Center, BOU",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/officeorder/1884272903933078.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://osapsnew.bou.ac.bd/public/storage/programs/79/pgdislm_circular_271_1796898337329.pdf",
+    "foundOn": "https://www.bou.ac.bd/BOU/Admission",
+    "foundAt": "2026-12-12T03:03:07.190Z",
+    "title": "Circular",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://osapsnew.bou.ac.bd/public/storage/programs/79/pgdislm_circular_271_1796898337329.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
   }
 ]
