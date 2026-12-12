@@ -24399,5 +24399,18 @@
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/0864580044d07f41687748658b65cd37.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-12T17:57:04.855Z",
+    "title": "নিয়োগ বিজ্ঞপ্তি (কর্মচারী)",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/0864580044d07f41687748658b65cd37.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
