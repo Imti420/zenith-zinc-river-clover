@@ -25127,5 +25127,31 @@
     "universityId": "uftb",
     "shortName": "UFTB",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/registration/1884788862845236.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T02:57:38.447Z",
+    "title": "Course registration fee notice MDM Program (5th Batch, 2027) 2026-12-16",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/registration/1884788862845236.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/registration/1884788436803088.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T02:57:38.447Z",
+    "title": "Course registration and Re-registration fee notice PGDM/CIM Program (251 Semester, 1st and 3rd Level) 2026-12-15",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/registration/1884788436803088.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
   }
 ]
