@@ -25335,5 +25335,70 @@
     "universityId": "neu",
     "shortName": "NeU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/admission-schedule-extension-of-mba-in-textiles-admission-test-session-january-2027",
+    "foundOn": "https://www.butex.edu.bd/homepage/",
+    "foundAt": "2026-12-17T16:10:58.877Z",
+    "title": "Admission Schedule Extension of MBA in Textiles Admission Test (Session-January, 2027)",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/admission-schedule-extension-of-mba-in-textiles-admission-test-session-january-2027",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/notice-of-deans-award-2026-giving-ceremony",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-12-17T16:11:04.584Z",
+    "title": "Notice of Dean’s Award-2026 Giving Ceremony",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/notice-of-deans-award-2026-giving-ceremony",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/examinaiton/1884817649999380.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T16:12:17.785Z",
+    "title": "Exam Schedule of MPH Program, 261 Term (2nd Semester) 2026-12-17",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/examinaiton/1884817649999380.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/examinaiton/1884818208883640.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T16:12:17.785Z",
+    "title": "Exam Schedule of MSARL Program 262 (July - December, 2026) Term (2nd Semester) 2026-12-17",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/examinaiton/1884818208883640.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/officeorder/1884817290881538.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T16:12:17.785Z",
+    "title": "Office Order of Dr. Sabina Yasmin, Professor (Home Economics), Open School, BOU",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/officeorder/1884817290881538.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
   }
 ]
