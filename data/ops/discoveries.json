@@ -25400,5 +25400,31 @@
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884879129381528.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-18T05:07:47.949Z",
+    "title": "Finally Selected Applicant List for Admission of MBA (Bangla) Program (12th Batch) 2026-12-17",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1884879129381528.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/flashnews/1884879165567028.pdf",
+    "foundOn": "https://www.bou.ac.bd/NoticeBoard/Admission",
+    "foundAt": "2026-12-18T05:07:50.008Z",
+    "title": "Finally Selected Applicant List for Admission of MBA (Bangla) Program (12th Batch)",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/flashnews/1884879165567028.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
   }
 ]
