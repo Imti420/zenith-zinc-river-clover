@@ -25595,5 +25595,31 @@
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
+  },
+  {
+    "url": "https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "foundOn": "https://result.ewubd.edu/",
+    "foundAt": "2026-12-19T11:52:06.964Z",
+    "title": "View",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "ewu:https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "universityId": "ewu",
+    "shortName": "EWU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/8e4ca8b95e3d9250f6d712a3d41cdd6d.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-19T11:55:02.057Z",
+    "title": "Admission Notice, Merit list & Waiting list for M.Sc. in CSE (Professional) Program, Spring-2027",
+    "kind": "pdf",
+    "score": 15,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/8e4ca8b95e3d9250f6d712a3d41cdd6d.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
