@@ -1,44 +1,5 @@
 [
   {
-    "url": "https://iu.ac.bd/public/images/notice/577a08753d7fbb9f595010d42b8d5751.pdf",
-    "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
-    "foundAt": "2026-11-04T22:31:47.711Z",
-    "title": "VIEW",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "iu:https://iu.ac.bd/public/images/notice/577a08753d7fbb9f595010d42b8d5751.pdf",
-    "universityId": "iu",
-    "shortName": "IU",
-    "downloaded": false
-  },
-  {
-    "url": "https://iu.ac.bd/public/images/notice/369cf9914b357c1581f724aaa88ab813.pdf",
-    "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
-    "foundAt": "2026-11-04T22:31:47.711Z",
-    "title": "VIEW",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "iu:https://iu.ac.bd/public/images/notice/369cf9914b357c1581f724aaa88ab813.pdf",
-    "universityId": "iu",
-    "shortName": "IU",
-    "downloaded": false
-  },
-  {
-    "url": "https://iu.ac.bd/public/images/notice/aedf90bffe602a45795338c69714959b.pdf",
-    "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
-    "foundAt": "2026-11-04T22:31:47.711Z",
-    "title": "VIEW",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "iu:https://iu.ac.bd/public/images/notice/aedf90bffe602a45795338c69714959b.pdf",
-    "universityId": "iu",
-    "shortName": "IU",
-    "downloaded": false
-  },
-  {
     "url": "https://iu.ac.bd/public/images/notice/ce39cefba9b7bf9f6e5b77e1e7be5e6b.pdf",
     "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
     "foundAt": "2026-11-04T22:31:47.711Z",
@@ -25997,6 +25958,45 @@
     "id": "jnu:https://jnu.ac.bd/assets/notice/b8ab3511589c6a394c32b5bada5a3d99.pdf",
     "universityId": "jnu",
     "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.du.ac.bd/du_post_details/notice/29593",
+    "foundOn": "https://www.du.ac.bd/",
+    "foundAt": "2026-12-22T12:05:05.059Z",
+    "title": "22 Dec Admission Notice for the Professional Masters in Disaster and Climate Resilience (PMDCR), 8th Batch (Session: 2026–2027, Winter Semester) 22 Dec, 2026",
+    "kind": "page",
+    "score": 13,
+    "sameSite": true,
+    "id": "du:https://www.du.ac.bd/du_post_details/notice/29593",
+    "universityId": "du",
+    "shortName": "DU",
+    "downloaded": false
+  },
+  {
+    "url": "https://ssl.du.ac.bd/storage/private/assets/images/ckeditorFiles/7068c073-1151-4f72-98e1-0c9f6efe0d78.pdf",
+    "foundOn": "https://www.du.ac.bd/du_post_details/notice/29463",
+    "foundAt": "2026-12-22T12:05:07.183Z",
+    "title": "মূল বিজ্ঞপ্তি দেখতে ক্লিক করুন...",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "du:https://ssl.du.ac.bd/storage/private/assets/images/ckeditorFiles/7068c073-1151-4f72-98e1-0c9f6efe0d78.pdf",
+    "universityId": "du",
+    "shortName": "DU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.du.ac.bd/du_post_details/notice/29463",
+    "foundOn": "https://www.du.ac.bd/",
+    "foundAt": "2026-12-22T12:05:07.184Z",
+    "title": "10 Dec মহাকবি মধুসূদন পদক প্রদান সম্পর্কিত সংশোধিত বিজ্ঞপ্তি 10 Dec, 2026",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "du:https://www.du.ac.bd/du_post_details/notice/29463",
+    "universityId": "du",
+    "shortName": "DU",
     "downloaded": false
   }
 ]
