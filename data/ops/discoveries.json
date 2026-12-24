@@ -1,44 +1,5 @@
 [
   {
-    "url": "https://www.brur.ac.bd/storage/academic/2024/May/2023-24-sikshabrshe-..._1715685326_277.pdf",
-    "foundOn": "https://www.brur.ac.bd/admission/undergraduate",
-    "foundAt": "2026-11-04T22:32:21.571Z",
-    "title": "২০২৩-২৪ শিক্ষাবর্ষে ভর্তির আসন সংখ্যা ও শর্তাবলীর বিজ্ঞপ্তি",
-    "kind": "pdf",
-    "score": 14,
-    "sameSite": true,
-    "id": "brur:https://www.brur.ac.bd/storage/academic/2024/May/2023-24-sikshabrshe-..._1715685326_277.pdf",
-    "universityId": "brur",
-    "shortName": "BRUR",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.brur.ac.bd/admission/undergraduate",
-    "foundOn": "https://www.brur.ac.bd/",
-    "foundAt": "2026-11-04T22:32:21.573Z",
-    "title": "Undergraduate",
-    "kind": "page",
-    "score": 7,
-    "sameSite": true,
-    "id": "brur:https://www.brur.ac.bd/admission/undergraduate",
-    "universityId": "brur",
-    "shortName": "BRUR",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.brur.ac.bd/admission/postgraduate",
-    "foundOn": "https://www.brur.ac.bd/",
-    "foundAt": "2026-11-04T22:32:23.536Z",
-    "title": "Postgraduate",
-    "kind": "page",
-    "score": 7,
-    "sameSite": true,
-    "id": "brur:https://www.brur.ac.bd/admission/postgraduate",
-    "universityId": "brur",
-    "shortName": "BRUR",
-    "downloaded": false
-  },
-  {
     "url": "https://www.bu.ac.bd/notice/20261015-1792924352-6adddac09b526",
     "foundOn": "https://www.bu.ac.bd/",
     "foundAt": "2026-11-04T22:32:29.604Z",
@@ -25997,6 +25958,45 @@
     "id": "cou:https://www.cou.ac.bd/news-events-notices/666",
     "universityId": "cou",
     "shortName": "CoU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.brur.ac.bd/storage/academic/2025/Dec/2025-26-sikshabrshe-..._1764845802_268.pdf",
+    "foundOn": "https://www.brur.ac.bd/admission/undergraduate",
+    "foundAt": "2026-12-24T23:52:19.665Z",
+    "title": "২০২৫-২৬ শিক্ষাবর্ষে ভর্তির আসন সংখ্যা ও শর্তাবলীর বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 14,
+    "sameSite": true,
+    "id": "brur:https://www.brur.ac.bd/storage/academic/2025/Dec/2025-26-sikshabrshe-..._1764845802_268.pdf",
+    "universityId": "brur",
+    "shortName": "BRUR",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.brur.ac.bd/storage/academic/2025/Feb/2024-25-sikshabrshe-..._1740719438_182.pdf",
+    "foundOn": "https://www.brur.ac.bd/admission/undergraduate",
+    "foundAt": "2026-12-24T23:52:19.665Z",
+    "title": "২০২৪-২৫ শিক্ষাবর্ষে ভর্তির আসন সংখ্যা ও শর্তাবলীর বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 14,
+    "sameSite": true,
+    "id": "brur:https://www.brur.ac.bd/storage/academic/2025/Feb/2024-25-sikshabrshe-..._1740719438_182.pdf",
+    "universityId": "brur",
+    "shortName": "BRUR",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.brur.ac.bd/storage/academic/2024/Oct/2023-2024-sikshabrsh..._1727953265_162.pdf",
+    "foundOn": "https://www.brur.ac.bd/admission/undergraduate",
+    "foundAt": "2026-12-24T23:52:19.665Z",
+    "title": "২০২৩-২০২৪ শিক্ষাবর্ষে স্নাতক (সম্মান) ১ম বর্ষের চুড়ান্ত ভর্তি বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 18,
+    "sameSite": true,
+    "id": "brur:https://www.brur.ac.bd/storage/academic/2024/Oct/2023-2024-sikshabrsh..._1727953265_162.pdf",
+    "universityId": "brur",
+    "shortName": "BRUR",
     "downloaded": false
   }
 ]
