@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/279_2031.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/279_2031.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/278_2044.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25995,6 +25982,19 @@
     "score": 14,
     "sameSite": true,
     "id": "rub:https://www.rub.ac.bd/assets/files/admissiondoc/S2023_24/migration_notice(2).pdf",
+    "universityId": "rub",
+    "shortName": "RUB",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.rub.ac.bd/assets/files/admissiondoc/S2023_24/%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%20%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BE.pdf",
+    "foundOn": "https://www.rub.ac.bd/",
+    "foundAt": "2026-12-26T02:24:58.279Z",
+    "title": "|| ২০২৩-২৪ শিক্ষাবর্ষের কোটার ভর্তি বিজ্ঞপ্তি ||",
+    "kind": "pdf",
+    "score": 25,
+    "sameSite": true,
+    "id": "rub:https://www.rub.ac.bd/assets/files/admissiondoc/S2023_24/%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A",
     "universityId": "rub",
     "shortName": "RUB",
     "downloaded": false
