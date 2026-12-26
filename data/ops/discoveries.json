@@ -1,31 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notice/278_2044.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "অফিস বিজ্ঞপ্তি (প্রধানমন্ত্রী স্বর্ণপদক)",
-    "kind": "pdf",
-    "score": 10,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/278_2044.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.rub.ac.bd/assets/files/notices/278_2044.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/278_2044.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/277_2035.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25997,6 +25971,32 @@
     "id": "rub:https://www.rub.ac.bd/assets/files/admissiondoc/S2023_24/%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A",
     "universityId": "rub",
     "shortName": "RUB",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2049?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-26T09:02:47.981Z",
+    "title": "26 Dec 2026 জানুয়ারী ২০২৭ ইং সেশনে এফসিপিএস (সাব- স্পেশালিটি) ভর্তি বিজ্ঞপ্তি - সার্জারী অনুষদ NEW",
+    "kind": "page",
+    "score": 20,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2049?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "foundOn": "https://web.iiuc.ac.bd/home/test-result",
+    "foundAt": "2026-12-26T09:08:58.606Z",
+    "title": "Click for download",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "iiuc:https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "universityId": "iiuc",
+    "shortName": "IIUC",
     "downloaded": false
   }
 ]
