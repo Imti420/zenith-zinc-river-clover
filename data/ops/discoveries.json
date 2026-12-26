@@ -1,31 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notice/277_2035.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "অফিস বিজ্ঞপ্তি (অস্থায়ী ছাত্র হল)",
-    "kind": "pdf",
-    "score": 10,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/277_2035.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.rub.ac.bd/assets/files/notices/277_2035.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/277_2035.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/273_2024.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25997,6 +25971,32 @@
     "id": "iiuc:https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
     "universityId": "iiuc",
     "shortName": "IIUC",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "foundOn": "https://www.iu.ac.bd/",
+    "foundAt": "2026-12-26T15:39:15.893Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://www.iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
+    "downloaded": false
+  },
+  {
+    "url": "https://iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
+    "foundAt": "2026-12-26T15:39:17.645Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
     "downloaded": false
   }
 ]
