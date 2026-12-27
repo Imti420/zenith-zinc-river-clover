@@ -1,31 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/263_2032.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/263_2032.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.rub.ac.bd/assets/files/notice/262_2024.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "২০২৫-২৬ শিক্ষাবর্ষের ১ম বর্ষ স্নাতক (সম্মান) শ্রেণির শূন্য আসনে ভর্তির সময়বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি",
-    "kind": "pdf",
-    "score": 14,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/262_2024.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notices/262_2024.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25997,6 +25971,32 @@
     "id": "bmu-med:https://www.bmu.ac.bd/notice/2053?from=all",
     "universityId": "bmu-med",
     "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://iau.edu.bd/wp-content/uploads/2026/12/cir1400.pdf",
+    "foundOn": "https://iau.edu.bd/",
+    "foundAt": "2026-12-27T16:38:53.161Z",
+    "title": "কর্মকর্তা-কর্মচারী নিয়োগ নির্বাচনী পরীক্ষা-২০২৭ এর সংশোধিত সময়সূচি ২৭/১২/২০২৬",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iau:https://iau.edu.bd/wp-content/uploads/2026/12/cir1400.pdf",
+    "universityId": "iau",
+    "shortName": "IAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.iu.ac.bd/public/images/notice/40571ede1f740cb2749fb767d714244a.pdf",
+    "foundOn": "https://www.iu.ac.bd/",
+    "foundAt": "2026-12-27T16:43:05.489Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://www.iu.ac.bd/public/images/notice/40571ede1f740cb2749fb767d714244a.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
     "downloaded": false
   }
 ]
