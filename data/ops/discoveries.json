@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/241_2042.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/241_2042.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/240_2045.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25995,6 +25982,19 @@
     "score": 6,
     "sameSite": true,
     "id": "bou:https://www.bou.ac.bd/upload/notice/officeorder/1885993543475235.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/flashnews/1886010443826976.pdf",
+    "foundOn": "https://www.bou.ac.bd/NoticeBoard/Admission",
+    "foundAt": "2026-12-30T18:45:52.910Z",
+    "title": "বেগম খালেদা জিয়ার মাজারে বাউবি উপাচার্যের শ্রদ্ধা নিবেদন, রুহের মাগফিরাত কামনায় দোয়া মাহফিল",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/flashnews/1886010443826976.pdf",
     "universityId": "bou",
     "shortName": "BOU",
     "downloaded": false
