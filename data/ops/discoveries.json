@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notice/235_2047.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "পুনঃভর্তি বিজ্ঞপ্তি ( ম্যানেজমেন্ট বিভাগ)",
-    "kind": "pdf",
-    "score": 22,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/235_2047.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notices/235_2047.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25997,6 +25984,19 @@
     "id": "jnu:https://jnu.ac.bd/assets/notice/913a1c99e7800dbb566dc45cde05a2bf.pdf",
     "universityId": "jnu",
     "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://prstu.ac.bd/notice_document/ILC_RECRUIT_V01.pdf",
+    "foundOn": "https://www.prstu.ac.bd/",
+    "foundAt": "2026-12-31T21:18:37.692Z",
+    "title": "বিশ্ববিদ্যালয়ে স্থাপিত ইন্টারন্যাশনাল ল্যাঙ্গুয়েজ সেন্টারে বিভিন্ন পদে নিয়োগ বিজ্ঞপ্তি (৩১-১২-২০২৬)",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "prstu:https://prstu.ac.bd/notice_document/ILC_RECRUIT_V01.pdf",
+    "universityId": "prstu",
+    "shortName": "PRSTU",
     "downloaded": false
   }
 ]
