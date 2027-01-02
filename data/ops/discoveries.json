@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/231_2034.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T22:32:36.361Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/231_2034.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/227_2020.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T22:32:36.361Z",
@@ -25997,6 +25984,19 @@
     "id": "bou:https://www.bou.ac.bd/upload/notice/flashnews/1886174024161510.pdf",
     "universityId": "bou",
     "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/admission/index",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2027-01-02T03:48:01.553Z",
+    "title": "Admission",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/admission/index",
+    "universityId": "hstu",
+    "shortName": "HSTU",
     "downloaded": false
   }
 ]
